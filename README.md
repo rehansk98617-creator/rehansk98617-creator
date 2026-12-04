@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Rehan 👋
 
-<!--
-**rehansk98617-creator/rehansk98617-creator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile.
 
-Here are some ideas to get you started:
+## 👨‍💻 About Me
+- Passionate about software development and continuous learning
+- Interested in web development, programming, and open-source projects
+- Always exploring new technologies and improving my skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+- Git & GitHub
+- HTML, CSS, and JavaScript
+- Programming fundamentals
+- Problem solving
+
+## 🌱 Currently Learning
+- Building practical projects
+- Improving coding and development skills
+- Exploring modern tools and frameworks
+
+## 🚀 Goals
+- Create useful projects
+- Contribute to open-source
+- Grow as a developer
+
+## 🤝 Connect
+- GitHub: [rehansk98617-creator](https://github.com/rehansk98617-creator)
+
+---
+
+⭐ Feel free to explore my repositories and projects!
