@@ -7,16 +7,10 @@ Welcome to my GitHub profile.
 - Interested in web development, programming, and open-source projects
 - Always exploring new technologies and improving my skills
 
-## 🛠️ Skills
+## 🛠️ Skills Currently Learning
 - Git & GitHub
 - HTML, CSS, and JavaScript
 - Programming fundamentals
-- Problem solving
-
-## 🌱 Currently Learning
-- Building practical projects
-- Improving coding and development skills
-- Exploring modern tools and frameworks
 
 ## 🚀 Goals
 - Create useful projects
